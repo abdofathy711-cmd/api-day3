@@ -1,0 +1,20 @@
+﻿@model TaskManagement.Service.DTOs.TaskDto
+@{ ViewData["Title"] = "Delete Task"; }
+
+<div class="page-heading">
+    <div><span class="text-danger fw-bold small text-uppercase">Danger zone</span><h1>Delete Task</h1></div>
+</div>
+
+<div class="surface-card form-card">
+    <div class="text-center mb-4">
+        <div class="display-6 mb-2">🗑️</div>
+        <p class="text-secondary mb-1">Are you sure you want to delete</p>
+        <h2 class="h4 fw-bold">@Model.Title</h2>
+    </div>
+    <form asp-action="Delete" asp-route-id="@Model.Id" method="post">
+        <div class="d-flex justify-content-center gap-2 border-top pt-3">
+            <button type="submit" class="btn btn-danger px-4">Delete permanently</button>
+            <a asp-action="Index" class="btn btn-light border px-4">Cancel</a>
+        </div>
+    </form>
+</div>

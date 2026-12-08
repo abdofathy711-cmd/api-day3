@@ -1,0 +1,15 @@
+C:\Users\abdelrhman\OneDrive - October 6 University Egypt\Desktop\API\day 3\TaskManagement.Service\obj\Debug\net9.0\TaskManagement.Service.csproj.AssemblyReference.cache
+C:\Users\abdelrhman\OneDrive - October 6 University Egypt\Desktop\API\day 3\TaskManagement.Service\obj\Debug\net9.0\TaskManagement.Service.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\abdelrhman\OneDrive - October 6 University Egypt\Desktop\API\day 3\TaskManagement.Service\obj\Debug\net9.0\TaskManagement.Service.AssemblyInfoInputs.cache
+C:\Users\abdelrhman\OneDrive - October 6 University Egypt\Desktop\API\day 3\TaskManagement.Service\obj\Debug\net9.0\TaskManagement.Service.AssemblyInfo.cs
+C:\Users\abdelrhman\OneDrive - October 6 University Egypt\Desktop\API\day 3\TaskManagement.Service\obj\Debug\net9.0\TaskManagement.Service.csproj.CoreCompileInputs.cache
+C:\Users\abdelrhman\OneDrive - October 6 University Egypt\Desktop\API\day 3\TaskManagement.Service\bin\Debug\net9.0\TaskManagement.Service.deps.json
+C:\Users\abdelrhman\OneDrive - October 6 University Egypt\Desktop\API\day 3\TaskManagement.Service\bin\Debug\net9.0\TaskManagement.Service.dll
+C:\Users\abdelrhman\OneDrive - October 6 University Egypt\Desktop\API\day 3\TaskManagement.Service\bin\Debug\net9.0\TaskManagement.Service.pdb
+C:\Users\abdelrhman\OneDrive - October 6 University Egypt\Desktop\API\day 3\TaskManagement.Service\bin\Debug\net9.0\TaskManagement.Core.dll
+C:\Users\abdelrhman\OneDrive - October 6 University Egypt\Desktop\API\day 3\TaskManagement.Service\bin\Debug\net9.0\TaskManagement.Core.pdb
+C:\Users\abdelrhman\OneDrive - October 6 University Egypt\Desktop\API\day 3\TaskManagement.Service\obj\Debug\net9.0\TaskMana.2D938F65.Up2Date
+C:\Users\abdelrhman\OneDrive - October 6 University Egypt\Desktop\API\day 3\TaskManagement.Service\obj\Debug\net9.0\TaskManagement.Service.dll
+C:\Users\abdelrhman\OneDrive - October 6 University Egypt\Desktop\API\day 3\TaskManagement.Service\obj\Debug\net9.0\refint\TaskManagement.Service.dll
+C:\Users\abdelrhman\OneDrive - October 6 University Egypt\Desktop\API\day 3\TaskManagement.Service\obj\Debug\net9.0\TaskManagement.Service.pdb
+C:\Users\abdelrhman\OneDrive - October 6 University Egypt\Desktop\API\day 3\TaskManagement.Service\obj\Debug\net9.0\ref\TaskManagement.Service.dll

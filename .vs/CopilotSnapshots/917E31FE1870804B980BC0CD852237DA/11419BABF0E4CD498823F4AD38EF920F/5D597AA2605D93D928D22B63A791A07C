@@ -1,0 +1,60 @@
+﻿@model IReadOnlyList<TaskManagement.Service.DTOs.TaskDto>
+@{
+    ViewData["Title"] = "Tasks";
+    bool? isCompleted = ViewBag.IsCompleted as bool?;
+    bool sortByDueDate = ViewBag.SortByDueDate ?? false;
+}
+<div class="page-heading">
+    <div>
+        <span class="text-primary fw-bold small text-uppercase">My workspace</span>
+        <h1>Tasks</h1>
+    </div>
+    <a asp-action="Create" class="btn btn-primary px-3">＋ New task</a>
+</div>
+
+<form method="get" class="surface-card filter-bar row g-3 align-items-center">
+    <div class="col-auto">
+        <select name="isCompleted" class="form-select" aria-label="Filter tasks">
+            <option value="">All tasks</option>
+            <option value="false" selected="@(isCompleted == false)">Incomplete</option>
+            <option value="true" selected="@(isCompleted == true)">Completed</option>
+        </select>
+    </div>
+    <div class="col-auto form-check mb-0">
+        <input class="form-check-input" type="checkbox" name="sortByDueDate" value="true" checked="@sortByDueDate" id="sortDueDate" />
+        <label class="form-check-label" for="sortDueDate">Sort by due date</label>
+    </div>
+    <div class="col-auto ms-md-auto"><button class="btn btn-dark" type="submit">Apply filters</button></div>
+</form>
+
+@if (Model.Count == 0)
+{
+    <div class="surface-card empty-state">
+        <strong>No tasks found</strong>
+        <span>Create a task or change the current filters.</span>
+    </div>
+}
+else
+{
+<div class="surface-card table-card">
+<table class="table align-middle mb-0">
+    <thead><tr><th>Title</th><th>Description</th><th>Completed</th><th>Created</th><th>Due</th><th></th></tr></thead>
+    <tbody>
+    @foreach (var task in Model)
+    {
+        <tr>
+            <td class="task-title">@task.Title</td>
+            <td class="text-secondary">@(string.IsNullOrWhiteSpace(task.Description) ? "—" : task.Description)</td>
+            <td><span class="status-badge @(task.IsCompleted ? "status-complete" : "status-open")">@(task.IsCompleted ? "✓ Completed" : "○ Open")</span></td>
+            <td>@task.CreatedAt.ToString("MMM d, yyyy")</td>
+            <td>@(task.DueDate?.ToString("MMM d, yyyy") ?? "—")</td>
+            <td class="text-end">
+                <a asp-action="Edit" asp-route-id="@task.Id" class="btn btn-sm btn-light border">Edit</a>
+                <a asp-action="Delete" asp-route-id="@task.Id" class="btn btn-sm btn-outline-danger ms-1">Delete</a>
+            </td>
+        </tr>
+    }
+    </tbody>
+</table>
+</div>
+}

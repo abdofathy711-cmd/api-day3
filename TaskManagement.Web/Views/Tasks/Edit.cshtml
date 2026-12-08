@@ -1,0 +1,32 @@
+@model TaskManagement.Service.DTOs.UpdateTaskDto
+@{ ViewData["Title"] = "Edit Task"; }
+
+<div class="page-heading">
+    <div><span class="text-primary fw-bold small text-uppercase">Update details</span><h1>Edit Task</h1></div>
+</div>
+
+<form asp-action="Edit" asp-route-id="@ViewContext.RouteData.Values["id"]" method="post" class="surface-card form-card">
+    <div asp-validation-summary="ModelOnly" class="alert alert-danger" role="alert"></div>
+    <div class="mb-3">
+        <label asp-for="Title" class="form-label fw-bold"></label>
+        <input asp-for="Title" class="form-control" />
+        <span asp-validation-for="Title" class="text-danger small"></span>
+    </div>
+    <div class="mb-3">
+        <label asp-for="Description" class="form-label fw-bold"></label>
+        <textarea asp-for="Description" class="form-control"></textarea>
+        <span asp-validation-for="Description" class="text-danger small"></span>
+    </div>
+    <div class="row g-3 mb-4">
+        <div class="col-md-8"><label asp-for="DueDate" class="form-label fw-bold"></label><input asp-for="DueDate" type="datetime-local" class="form-control" /></div>
+        <div class="col-md-4 d-flex align-items-end pb-2">
+            <div class="form-check"><input asp-for="IsCompleted" class="form-check-input" /><label asp-for="IsCompleted" class="form-check-label fw-bold"></label></div>
+        </div>
+    </div>
+    <div class="d-flex gap-2 border-top pt-3">
+        <button type="submit" class="btn btn-primary px-4">Save changes</button>
+        <a asp-action="Index" class="btn btn-light border px-4">Cancel</a>
+    </div>
+</form>
+
+@section Scripts { <partial name="_ValidationScriptsPartial" /> }

@@ -1,0 +1,197 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\abdelrhman\\OneDrive - October 6 University Egypt\\Desktop\\API\\day 3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5D09D5FB-4177-55AB-BACD-6703AD54FC57}|TaskManagement.Web\\TaskManagement.Web.csproj|c:\\users\\abdelrhman\\onedrive - october 6 university egypt\\desktop\\api\\day 3\\taskmanagement.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D09D5FB-4177-55AB-BACD-6703AD54FC57}|TaskManagement.Web\\TaskManagement.Web.csproj|solutionrelative:taskmanagement.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D09D5FB-4177-55AB-BACD-6703AD54FC57}|TaskManagement.Web\\TaskManagement.Web.csproj|c:\\users\\abdelrhman\\onedrive - october 6 university egypt\\desktop\\api\\day 3\\taskmanagement.web\\views\\tasks\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5D09D5FB-4177-55AB-BACD-6703AD54FC57}|TaskManagement.Web\\TaskManagement.Web.csproj|solutionrelative:taskmanagement.web\\views\\tasks\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D09D5FB-4177-55AB-BACD-6703AD54FC57}|TaskManagement.Web\\TaskManagement.Web.csproj|c:\\users\\abdelrhman\\onedrive - october 6 university egypt\\desktop\\api\\day 3\\taskmanagement.web\\views\\tasks\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5D09D5FB-4177-55AB-BACD-6703AD54FC57}|TaskManagement.Web\\TaskManagement.Web.csproj|solutionrelative:taskmanagement.web\\views\\tasks\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D09D5FB-4177-55AB-BACD-6703AD54FC57}|TaskManagement.Web\\TaskManagement.Web.csproj|c:\\users\\abdelrhman\\onedrive - october 6 university egypt\\desktop\\api\\day 3\\taskmanagement.web\\views\\tasks\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5D09D5FB-4177-55AB-BACD-6703AD54FC57}|TaskManagement.Web\\TaskManagement.Web.csproj|solutionrelative:taskmanagement.web\\views\\tasks\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D09D5FB-4177-55AB-BACD-6703AD54FC57}|TaskManagement.Web\\TaskManagement.Web.csproj|c:\\users\\abdelrhman\\onedrive - october 6 university egypt\\desktop\\api\\day 3\\taskmanagement.web\\views\\tasks\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5D09D5FB-4177-55AB-BACD-6703AD54FC57}|TaskManagement.Web\\TaskManagement.Web.csproj|solutionrelative:taskmanagement.web\\views\\tasks\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D09D5FB-4177-55AB-BACD-6703AD54FC57}|TaskManagement.Web\\TaskManagement.Web.csproj|c:\\users\\abdelrhman\\onedrive - october 6 university egypt\\desktop\\api\\day 3\\taskmanagement.web\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5D09D5FB-4177-55AB-BACD-6703AD54FC57}|TaskManagement.Web\\TaskManagement.Web.csproj|solutionrelative:taskmanagement.web\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D09D5FB-4177-55AB-BACD-6703AD54FC57}|TaskManagement.Web\\TaskManagement.Web.csproj|c:\\users\\abdelrhman\\onedrive - october 6 university egypt\\desktop\\api\\day 3\\taskmanagement.web\\taskmanagement.web.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{5D09D5FB-4177-55AB-BACD-6703AD54FC57}|TaskManagement.Web\\TaskManagement.Web.csproj|solutionrelative:taskmanagement.web\\taskmanagement.web.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D09D5FB-4177-55AB-BACD-6703AD54FC57}|TaskManagement.Web\\TaskManagement.Web.csproj|c:\\users\\abdelrhman\\onedrive - october 6 university egypt\\desktop\\api\\day 3\\taskmanagement.web\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{5D09D5FB-4177-55AB-BACD-6703AD54FC57}|TaskManagement.Web\\TaskManagement.Web.csproj|solutionrelative:taskmanagement.web\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D09D5FB-4177-55AB-BACD-6703AD54FC57}|TaskManagement.Web\\TaskManagement.Web.csproj|c:\\users\\abdelrhman\\onedrive - october 6 university egypt\\desktop\\api\\day 3\\taskmanagement.web\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{5D09D5FB-4177-55AB-BACD-6703AD54FC57}|TaskManagement.Web\\TaskManagement.Web.csproj|solutionrelative:taskmanagement.web\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 14,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{fbcae063-e2c0-4ab1-a516-996ea3dafb72}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{c3d4e5f6-a7b8-9012-cdef-ab3456789012}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\abdelrhman\\OneDrive - October 6 University Egypt\\Desktop\\API\\day 3\\TaskManagement.Web\\Views\\Tasks\\Delete.cshtml",
+              "RelativeDocumentMoniker": "TaskManagement.Web\\Views\\Tasks\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\abdelrhman\\OneDrive - October 6 University Egypt\\Desktop\\API\\day 3\\TaskManagement.Web\\Views\\Tasks\\Delete.cshtml",
+              "RelativeToolTip": "TaskManagement.Web\\Views\\Tasks\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-07T19:30:57.582Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\abdelrhman\\OneDrive - October 6 University Egypt\\Desktop\\API\\day 3\\TaskManagement.Web\\Views\\Tasks\\Edit.cshtml",
+              "RelativeDocumentMoniker": "TaskManagement.Web\\Views\\Tasks\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\abdelrhman\\OneDrive - October 6 University Egypt\\Desktop\\API\\day 3\\TaskManagement.Web\\Views\\Tasks\\Edit.cshtml",
+              "RelativeToolTip": "TaskManagement.Web\\Views\\Tasks\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-07T19:27:58.49Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\abdelrhman\\OneDrive - October 6 University Egypt\\Desktop\\API\\day 3\\TaskManagement.Web\\Views\\Tasks\\Create.cshtml",
+              "RelativeDocumentMoniker": "TaskManagement.Web\\Views\\Tasks\\Create.cshtml",
+              "ToolTip": "C:\\Users\\abdelrhman\\OneDrive - October 6 University Egypt\\Desktop\\API\\day 3\\TaskManagement.Web\\Views\\Tasks\\Create.cshtml",
+              "RelativeToolTip": "TaskManagement.Web\\Views\\Tasks\\Create.cshtml",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-07T19:30:57.385Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\abdelrhman\\OneDrive - October 6 University Egypt\\Desktop\\API\\day 3\\TaskManagement.Web\\Views\\Tasks\\Index.cshtml",
+              "RelativeDocumentMoniker": "TaskManagement.Web\\Views\\Tasks\\Index.cshtml",
+              "ToolTip": "C:\\Users\\abdelrhman\\OneDrive - October 6 University Egypt\\Desktop\\API\\day 3\\TaskManagement.Web\\Views\\Tasks\\Index.cshtml",
+              "RelativeToolTip": "TaskManagement.Web\\Views\\Tasks\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-07T19:29:07.579Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\abdelrhman\\OneDrive - October 6 University Egypt\\Desktop\\API\\day 3\\TaskManagement.Web\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "TaskManagement.Web\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\abdelrhman\\OneDrive - October 6 University Egypt\\Desktop\\API\\day 3\\TaskManagement.Web\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "TaskManagement.Web\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-12-07T19:29:07.364Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\abdelrhman\\OneDrive - October 6 University Egypt\\Desktop\\API\\day 3\\TaskManagement.Web\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "TaskManagement.Web\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\abdelrhman\\OneDrive - October 6 University Egypt\\Desktop\\API\\day 3\\TaskManagement.Web\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "TaskManagement.Web\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-07T19:29:07.158Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\abdelrhman\\OneDrive - October 6 University Egypt\\Desktop\\API\\day 3\\TaskManagement.Web\\Program.cs",
+              "RelativeDocumentMoniker": "TaskManagement.Web\\Program.cs",
+              "ToolTip": "C:\\Users\\abdelrhman\\OneDrive - October 6 University Egypt\\Desktop\\API\\day 3\\TaskManagement.Web\\Program.cs",
+              "RelativeToolTip": "TaskManagement.Web\\Program.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAAACwAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T19:18:57.922Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\abdelrhman\\OneDrive - October 6 University Egypt\\Desktop\\API\\day 3\\TaskManagement.Web\\appsettings.json",
+              "RelativeDocumentMoniker": "TaskManagement.Web\\appsettings.json",
+              "ToolTip": "C:\\Users\\abdelrhman\\OneDrive - October 6 University Egypt\\Desktop\\API\\day 3\\TaskManagement.Web\\appsettings.json",
+              "RelativeToolTip": "TaskManagement.Web\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-07T19:18:57.695Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TaskManagement.Web.csproj",
+              "DocumentMoniker": "C:\\Users\\abdelrhman\\OneDrive - October 6 University Egypt\\Desktop\\API\\day 3\\TaskManagement.Web\\TaskManagement.Web.csproj",
+              "RelativeDocumentMoniker": "TaskManagement.Web\\TaskManagement.Web.csproj",
+              "ToolTip": "C:\\Users\\abdelrhman\\OneDrive - October 6 University Egypt\\Desktop\\API\\day 3\\TaskManagement.Web\\TaskManagement.Web.csproj",
+              "RelativeToolTip": "TaskManagement.Web\\TaskManagement.Web.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-07T19:18:57.237Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

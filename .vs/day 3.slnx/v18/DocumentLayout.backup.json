@@ -1,0 +1,494 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\abdelrhman\\OneDrive - October 6 University Egypt\\Desktop\\API\\day 3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\abdelrhman\\OneDrive - October 6 University Egypt\\Desktop\\API\\day 3\\TaskManagement.Web\\Views\\Tasks\\Edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:TaskManagement.Web\\Views\\Tasks\\Edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\abdelrhman\\OneDrive - October 6 University Egypt\\Desktop\\API\\day 3\\TaskManagement.Web\\Views\\Tasks\\Delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:TaskManagement.Web\\Views\\Tasks\\Delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\abdelrhman\\OneDrive - October 6 University Egypt\\Desktop\\API\\day 3\\TaskManagement.Tests\\TaskRepositoryTests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:TaskManagement.Tests\\TaskRepositoryTests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\abdelrhman\\OneDrive - October 6 University Egypt\\Desktop\\API\\day 3\\TaskManagement.Infrastructure\\Repositories\\TaskRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:TaskManagement.Infrastructure\\Repositories\\TaskRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\abdelrhman\\OneDrive - October 6 University Egypt\\Desktop\\API\\day 3\\TaskManagement.Infrastructure\\Persistence\\TaskManagementDbContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:TaskManagement.Infrastructure\\Persistence\\TaskManagementDbContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\abdelrhman\\OneDrive - October 6 University Egypt\\Desktop\\API\\day 3\\TaskManagement.Infrastructure\\Configurations\\TaskItemConfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:TaskManagement.Infrastructure\\Configurations\\TaskItemConfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\abdelrhman\\OneDrive - October 6 University Egypt\\Desktop\\API\\day 3\\TaskManagement.Core\\Interfaces\\ITaskRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:TaskManagement.Core\\Interfaces\\ITaskRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\abdelrhman\\OneDrive - October 6 University Egypt\\Desktop\\API\\day 3\\TaskManagement.Core\\Entities\\TaskItem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:TaskManagement.Core\\Entities\\TaskItem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\abdelrhman\\OneDrive - October 6 University Egypt\\Desktop\\API\\day 3\\TaskManagement.Infrastructure\\DependencyInjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:TaskManagement.Infrastructure\\DependencyInjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\abdelrhman\\OneDrive - October 6 University Egypt\\Desktop\\API\\day 3\\TaskManagement.Service\\DTOs\\TaskDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:TaskManagement.Service\\DTOs\\TaskDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\abdelrhman\\OneDrive - October 6 University Egypt\\Desktop\\API\\day 3\\TaskManagement.Service\\DTOs\\CreateTaskDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:TaskManagement.Service\\DTOs\\CreateTaskDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\abdelrhman\\OneDrive - October 6 University Egypt\\Desktop\\API\\day 3\\TaskManagement.Service\\DTOs\\UpdateTaskDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:TaskManagement.Service\\DTOs\\UpdateTaskDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\abdelrhman\\OneDrive - October 6 University Egypt\\Desktop\\API\\day 3\\TaskManagement.Service\\Exceptions\\TaskValidationException.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:TaskManagement.Service\\Exceptions\\TaskValidationException.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\abdelrhman\\OneDrive - October 6 University Egypt\\Desktop\\API\\day 3\\TaskManagement.Service\\Interfaces\\ITaskService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:TaskManagement.Service\\Interfaces\\ITaskService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\abdelrhman\\OneDrive - October 6 University Egypt\\Desktop\\API\\day 3\\TaskManagement.Service\\DependencyInjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:TaskManagement.Service\\DependencyInjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\abdelrhman\\OneDrive - October 6 University Egypt\\Desktop\\API\\day 3\\TaskManagement.Service\\Services\\TaskService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:TaskManagement.Service\\Services\\TaskService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\abdelrhman\\OneDrive - October 6 University Egypt\\Desktop\\API\\day 3\\TaskManagement.Web\\Controllers\\TasksApiController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:TaskManagement.Web\\Controllers\\TasksApiController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\abdelrhman\\OneDrive - October 6 University Egypt\\Desktop\\API\\day 3\\TaskManagement.Web\\Services\\ITasksApiClient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:TaskManagement.Web\\Services\\ITasksApiClient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\abdelrhman\\OneDrive - October 6 University Egypt\\Desktop\\API\\day 3\\TaskManagement.Web\\Services\\TasksApiClient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:TaskManagement.Web\\Services\\TasksApiClient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\abdelrhman\\OneDrive - October 6 University Egypt\\Desktop\\API\\day 3\\TaskManagement.Web\\Controllers\\TasksController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:TaskManagement.Web\\Controllers\\TasksController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\abdelrhman\\OneDrive - October 6 University Egypt\\Desktop\\API\\day 3\\TaskManagement.Web\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:TaskManagement.Web\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\abdelrhman\\OneDrive - October 6 University Egypt\\Desktop\\API\\day 3\\TaskManagement.Web\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:TaskManagement.Web\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\abdelrhman\\OneDrive - October 6 University Egypt\\Desktop\\API\\day 3\\TaskManagement.Web\\Views\\Tasks\\Create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:TaskManagement.Web\\Views\\Tasks\\Create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\abdelrhman\\OneDrive - October 6 University Egypt\\Desktop\\API\\day 3\\TaskManagement.Web\\Views\\Tasks\\Index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:TaskManagement.Web\\Views\\Tasks\\Index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\abdelrhman\\OneDrive - October 6 University Egypt\\Desktop\\API\\day 3\\TaskManagement.Tests\\UnitTest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:TaskManagement.Tests\\UnitTest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\abdelrhman\\OneDrive - October 6 University Egypt\\Desktop\\API\\day 3\\TaskManagement.Web\\TaskManagement.Web.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:TaskManagement.Web\\TaskManagement.Web.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 12,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{fbcae063-e2c0-4ab1-a516-996ea3dafb72}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{c3d4e5f6-a7b8-9012-cdef-ab3456789012}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "TaskManagement.Web.csproj",
+              "DocumentMoniker": "C:\\Users\\abdelrhman\\OneDrive - October 6 University Egypt\\Desktop\\API\\day 3\\TaskManagement.Web\\TaskManagement.Web.csproj",
+              "RelativeDocumentMoniker": "TaskManagement.Web\\TaskManagement.Web.csproj",
+              "ToolTip": "C:\\Users\\abdelrhman\\OneDrive - October 6 University Egypt\\Desktop\\API\\day 3\\TaskManagement.Web\\TaskManagement.Web.csproj",
+              "RelativeToolTip": "TaskManagement.Web\\TaskManagement.Web.csproj",
+              "ViewState": "AgIAABAAAAAAAAAAAABBwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-07T18:55:30.149Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TaskRepositoryTests.cs",
+              "DocumentMoniker": "C:\\Users\\abdelrhman\\OneDrive - October 6 University Egypt\\Desktop\\API\\day 3\\TaskManagement.Tests\\TaskRepositoryTests.cs",
+              "RelativeDocumentMoniker": "TaskManagement.Tests\\TaskRepositoryTests.cs",
+              "ToolTip": "C:\\Users\\abdelrhman\\OneDrive - October 6 University Egypt\\Desktop\\API\\day 3\\TaskManagement.Tests\\TaskRepositoryTests.cs",
+              "RelativeToolTip": "TaskManagement.Tests\\TaskRepositoryTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T18:52:20.684Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "C:\\Users\\abdelrhman\\OneDrive - October 6 University Egypt\\Desktop\\API\\day 3\\TaskManagement.Tests\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "TaskManagement.Tests\\UnitTest1.cs",
+              "ToolTip": "C:\\Users\\abdelrhman\\OneDrive - October 6 University Egypt\\Desktop\\API\\day 3\\TaskManagement.Tests\\UnitTest1.cs",
+              "RelativeToolTip": "TaskManagement.Tests\\UnitTest1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T18:52:09.915Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\abdelrhman\\OneDrive - October 6 University Egypt\\Desktop\\API\\day 3\\TaskManagement.Web\\Views\\Tasks\\Delete.cshtml",
+              "RelativeDocumentMoniker": "TaskManagement.Web\\Views\\Tasks\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\abdelrhman\\OneDrive - October 6 University Egypt\\Desktop\\API\\day 3\\TaskManagement.Web\\Views\\Tasks\\Delete.cshtml",
+              "RelativeToolTip": "TaskManagement.Web\\Views\\Tasks\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-07T18:52:01.304Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\abdelrhman\\OneDrive - October 6 University Egypt\\Desktop\\API\\day 3\\TaskManagement.Web\\Views\\Tasks\\Edit.cshtml",
+              "RelativeDocumentMoniker": "TaskManagement.Web\\Views\\Tasks\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\abdelrhman\\OneDrive - October 6 University Egypt\\Desktop\\API\\day 3\\TaskManagement.Web\\Views\\Tasks\\Edit.cshtml",
+              "RelativeToolTip": "TaskManagement.Web\\Views\\Tasks\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-07T18:52:01.236Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\abdelrhman\\OneDrive - October 6 University Egypt\\Desktop\\API\\day 3\\TaskManagement.Web\\Views\\Tasks\\Index.cshtml",
+              "RelativeDocumentMoniker": "TaskManagement.Web\\Views\\Tasks\\Index.cshtml",
+              "ToolTip": "C:\\Users\\abdelrhman\\OneDrive - October 6 University Egypt\\Desktop\\API\\day 3\\TaskManagement.Web\\Views\\Tasks\\Index.cshtml",
+              "RelativeToolTip": "TaskManagement.Web\\Views\\Tasks\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-07T18:52:01.16Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\abdelrhman\\OneDrive - October 6 University Egypt\\Desktop\\API\\day 3\\TaskManagement.Web\\Views\\Tasks\\Create.cshtml",
+              "RelativeDocumentMoniker": "TaskManagement.Web\\Views\\Tasks\\Create.cshtml",
+              "ToolTip": "C:\\Users\\abdelrhman\\OneDrive - October 6 University Egypt\\Desktop\\API\\day 3\\TaskManagement.Web\\Views\\Tasks\\Create.cshtml",
+              "RelativeToolTip": "TaskManagement.Web\\Views\\Tasks\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-07T18:52:00.653Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\abdelrhman\\OneDrive - October 6 University Egypt\\Desktop\\API\\day 3\\TaskManagement.Web\\appsettings.json",
+              "RelativeDocumentMoniker": "TaskManagement.Web\\appsettings.json",
+              "ToolTip": "C:\\Users\\abdelrhman\\OneDrive - October 6 University Egypt\\Desktop\\API\\day 3\\TaskManagement.Web\\appsettings.json",
+              "RelativeToolTip": "TaskManagement.Web\\appsettings.json",
+              "ViewState": "AgIAAAMAAAAAAAAAAIBJwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-07T18:51:33.634Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\abdelrhman\\OneDrive - October 6 University Egypt\\Desktop\\API\\day 3\\TaskManagement.Web\\Program.cs",
+              "RelativeDocumentMoniker": "TaskManagement.Web\\Program.cs",
+              "ToolTip": "C:\\Users\\abdelrhman\\OneDrive - October 6 University Egypt\\Desktop\\API\\day 3\\TaskManagement.Web\\Program.cs",
+              "RelativeToolTip": "TaskManagement.Web\\Program.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAIBJwAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T18:51:33.226Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "TasksController.cs",
+              "DocumentMoniker": "C:\\Users\\abdelrhman\\OneDrive - October 6 University Egypt\\Desktop\\API\\day 3\\TaskManagement.Web\\Controllers\\TasksController.cs",
+              "RelativeDocumentMoniker": "TaskManagement.Web\\Controllers\\TasksController.cs",
+              "ToolTip": "C:\\Users\\abdelrhman\\OneDrive - October 6 University Egypt\\Desktop\\API\\day 3\\TaskManagement.Web\\Controllers\\TasksController.cs",
+              "RelativeToolTip": "TaskManagement.Web\\Controllers\\TasksController.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAIBJwEgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T18:51:17.28Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "TasksApiClient.cs",
+              "DocumentMoniker": "C:\\Users\\abdelrhman\\OneDrive - October 6 University Egypt\\Desktop\\API\\day 3\\TaskManagement.Web\\Services\\TasksApiClient.cs",
+              "RelativeDocumentMoniker": "TaskManagement.Web\\Services\\TasksApiClient.cs",
+              "ToolTip": "C:\\Users\\abdelrhman\\OneDrive - October 6 University Egypt\\Desktop\\API\\day 3\\TaskManagement.Web\\Services\\TasksApiClient.cs",
+              "RelativeToolTip": "TaskManagement.Web\\Services\\TasksApiClient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T18:51:17.106Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ITasksApiClient.cs",
+              "DocumentMoniker": "C:\\Users\\abdelrhman\\OneDrive - October 6 University Egypt\\Desktop\\API\\day 3\\TaskManagement.Web\\Services\\ITasksApiClient.cs",
+              "RelativeDocumentMoniker": "TaskManagement.Web\\Services\\ITasksApiClient.cs",
+              "ToolTip": "C:\\Users\\abdelrhman\\OneDrive - October 6 University Egypt\\Desktop\\API\\day 3\\TaskManagement.Web\\Services\\ITasksApiClient.cs",
+              "RelativeToolTip": "TaskManagement.Web\\Services\\ITasksApiClient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T18:51:17.025Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "TasksApiController.cs",
+              "DocumentMoniker": "C:\\Users\\abdelrhman\\OneDrive - October 6 University Egypt\\Desktop\\API\\day 3\\TaskManagement.Web\\Controllers\\TasksApiController.cs",
+              "RelativeDocumentMoniker": "TaskManagement.Web\\Controllers\\TasksApiController.cs",
+              "ToolTip": "C:\\Users\\abdelrhman\\OneDrive - October 6 University Egypt\\Desktop\\API\\day 3\\TaskManagement.Web\\Controllers\\TasksApiController.cs",
+              "RelativeToolTip": "TaskManagement.Web\\Controllers\\TasksApiController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T18:51:16.874Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "TaskService.cs",
+              "DocumentMoniker": "C:\\Users\\abdelrhman\\OneDrive - October 6 University Egypt\\Desktop\\API\\day 3\\TaskManagement.Service\\Services\\TaskService.cs",
+              "RelativeDocumentMoniker": "TaskManagement.Service\\Services\\TaskService.cs",
+              "ToolTip": "C:\\Users\\abdelrhman\\OneDrive - October 6 University Egypt\\Desktop\\API\\day 3\\TaskManagement.Service\\Services\\TaskService.cs",
+              "RelativeToolTip": "TaskManagement.Service\\Services\\TaskService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAE8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T18:50:48.173Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "DependencyInjection.cs",
+              "DocumentMoniker": "C:\\Users\\abdelrhman\\OneDrive - October 6 University Egypt\\Desktop\\API\\day 3\\TaskManagement.Service\\DependencyInjection.cs",
+              "RelativeDocumentMoniker": "TaskManagement.Service\\DependencyInjection.cs",
+              "ToolTip": "C:\\Users\\abdelrhman\\OneDrive - October 6 University Egypt\\Desktop\\API\\day 3\\TaskManagement.Service\\DependencyInjection.cs",
+              "RelativeToolTip": "TaskManagement.Service\\DependencyInjection.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAABBwA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T18:50:48.054Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ITaskService.cs",
+              "DocumentMoniker": "C:\\Users\\abdelrhman\\OneDrive - October 6 University Egypt\\Desktop\\API\\day 3\\TaskManagement.Service\\Interfaces\\ITaskService.cs",
+              "RelativeDocumentMoniker": "TaskManagement.Service\\Interfaces\\ITaskService.cs",
+              "ToolTip": "C:\\Users\\abdelrhman\\OneDrive - October 6 University Egypt\\Desktop\\API\\day 3\\TaskManagement.Service\\Interfaces\\ITaskService.cs",
+              "RelativeToolTip": "TaskManagement.Service\\Interfaces\\ITaskService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T18:50:47.819Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "TaskValidationException.cs",
+              "DocumentMoniker": "C:\\Users\\abdelrhman\\OneDrive - October 6 University Egypt\\Desktop\\API\\day 3\\TaskManagement.Service\\Exceptions\\TaskValidationException.cs",
+              "RelativeDocumentMoniker": "TaskManagement.Service\\Exceptions\\TaskValidationException.cs",
+              "ToolTip": "C:\\Users\\abdelrhman\\OneDrive - October 6 University Egypt\\Desktop\\API\\day 3\\TaskManagement.Service\\Exceptions\\TaskValidationException.cs",
+              "RelativeToolTip": "TaskManagement.Service\\Exceptions\\TaskValidationException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T18:50:47.729Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "UpdateTaskDto.cs",
+              "DocumentMoniker": "C:\\Users\\abdelrhman\\OneDrive - October 6 University Egypt\\Desktop\\API\\day 3\\TaskManagement.Service\\DTOs\\UpdateTaskDto.cs",
+              "RelativeDocumentMoniker": "TaskManagement.Service\\DTOs\\UpdateTaskDto.cs",
+              "ToolTip": "C:\\Users\\abdelrhman\\OneDrive - October 6 University Egypt\\Desktop\\API\\day 3\\TaskManagement.Service\\DTOs\\UpdateTaskDto.cs",
+              "RelativeToolTip": "TaskManagement.Service\\DTOs\\UpdateTaskDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T18:50:47.568Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CreateTaskDto.cs",
+              "DocumentMoniker": "C:\\Users\\abdelrhman\\OneDrive - October 6 University Egypt\\Desktop\\API\\day 3\\TaskManagement.Service\\DTOs\\CreateTaskDto.cs",
+              "RelativeDocumentMoniker": "TaskManagement.Service\\DTOs\\CreateTaskDto.cs",
+              "ToolTip": "C:\\Users\\abdelrhman\\OneDrive - October 6 University Egypt\\Desktop\\API\\day 3\\TaskManagement.Service\\DTOs\\CreateTaskDto.cs",
+              "RelativeToolTip": "TaskManagement.Service\\DTOs\\CreateTaskDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T18:50:47.444Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "TaskDto.cs",
+              "DocumentMoniker": "C:\\Users\\abdelrhman\\OneDrive - October 6 University Egypt\\Desktop\\API\\day 3\\TaskManagement.Service\\DTOs\\TaskDto.cs",
+              "RelativeDocumentMoniker": "TaskManagement.Service\\DTOs\\TaskDto.cs",
+              "ToolTip": "C:\\Users\\abdelrhman\\OneDrive - October 6 University Egypt\\Desktop\\API\\day 3\\TaskManagement.Service\\DTOs\\TaskDto.cs",
+              "RelativeToolTip": "TaskManagement.Service\\DTOs\\TaskDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T18:50:47.323Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DependencyInjection.cs",
+              "DocumentMoniker": "C:\\Users\\abdelrhman\\OneDrive - October 6 University Egypt\\Desktop\\API\\day 3\\TaskManagement.Infrastructure\\DependencyInjection.cs",
+              "RelativeDocumentMoniker": "TaskManagement.Infrastructure\\DependencyInjection.cs",
+              "ToolTip": "C:\\Users\\abdelrhman\\OneDrive - October 6 University Egypt\\Desktop\\API\\day 3\\TaskManagement.Infrastructure\\DependencyInjection.cs",
+              "RelativeToolTip": "TaskManagement.Infrastructure\\DependencyInjection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T18:50:29.179Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TaskItem.cs",
+              "DocumentMoniker": "C:\\Users\\abdelrhman\\OneDrive - October 6 University Egypt\\Desktop\\API\\day 3\\TaskManagement.Core\\Entities\\TaskItem.cs",
+              "RelativeDocumentMoniker": "TaskManagement.Core\\Entities\\TaskItem.cs",
+              "ToolTip": "C:\\Users\\abdelrhman\\OneDrive - October 6 University Egypt\\Desktop\\API\\day 3\\TaskManagement.Core\\Entities\\TaskItem.cs",
+              "RelativeToolTip": "TaskManagement.Core\\Entities\\TaskItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T18:50:29.106Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ITaskRepository.cs",
+              "DocumentMoniker": "C:\\Users\\abdelrhman\\OneDrive - October 6 University Egypt\\Desktop\\API\\day 3\\TaskManagement.Core\\Interfaces\\ITaskRepository.cs",
+              "RelativeDocumentMoniker": "TaskManagement.Core\\Interfaces\\ITaskRepository.cs",
+              "ToolTip": "C:\\Users\\abdelrhman\\OneDrive - October 6 University Egypt\\Desktop\\API\\day 3\\TaskManagement.Core\\Interfaces\\ITaskRepository.cs",
+              "RelativeToolTip": "TaskManagement.Core\\Interfaces\\ITaskRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T18:50:29.015Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TaskItemConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\abdelrhman\\OneDrive - October 6 University Egypt\\Desktop\\API\\day 3\\TaskManagement.Infrastructure\\Configurations\\TaskItemConfiguration.cs",
+              "RelativeDocumentMoniker": "TaskManagement.Infrastructure\\Configurations\\TaskItemConfiguration.cs",
+              "ToolTip": "C:\\Users\\abdelrhman\\OneDrive - October 6 University Egypt\\Desktop\\API\\day 3\\TaskManagement.Infrastructure\\Configurations\\TaskItemConfiguration.cs",
+              "RelativeToolTip": "TaskManagement.Infrastructure\\Configurations\\TaskItemConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T18:50:28.873Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TaskManagementDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\abdelrhman\\OneDrive - October 6 University Egypt\\Desktop\\API\\day 3\\TaskManagement.Infrastructure\\Persistence\\TaskManagementDbContext.cs",
+              "RelativeDocumentMoniker": "TaskManagement.Infrastructure\\Persistence\\TaskManagementDbContext.cs",
+              "ToolTip": "C:\\Users\\abdelrhman\\OneDrive - October 6 University Egypt\\Desktop\\API\\day 3\\TaskManagement.Infrastructure\\Persistence\\TaskManagementDbContext.cs",
+              "RelativeToolTip": "TaskManagement.Infrastructure\\Persistence\\TaskManagementDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T18:50:28.543Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TaskRepository.cs",
+              "DocumentMoniker": "C:\\Users\\abdelrhman\\OneDrive - October 6 University Egypt\\Desktop\\API\\day 3\\TaskManagement.Infrastructure\\Repositories\\TaskRepository.cs",
+              "RelativeDocumentMoniker": "TaskManagement.Infrastructure\\Repositories\\TaskRepository.cs",
+              "ToolTip": "C:\\Users\\abdelrhman\\OneDrive - October 6 University Egypt\\Desktop\\API\\day 3\\TaskManagement.Infrastructure\\Repositories\\TaskRepository.cs",
+              "RelativeToolTip": "TaskManagement.Infrastructure\\Repositories\\TaskRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T18:50:24.972Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

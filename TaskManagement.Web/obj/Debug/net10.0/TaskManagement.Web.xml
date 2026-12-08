@@ -1,0 +1,35 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>TaskManagement.Web</name>
+    </assembly>
+    <members>
+        <member name="M:TaskManagement.Web.Controllers.TasksApiController.GetAll(System.Nullable{System.Boolean},System.Boolean)">
+            <summary>Gets tasks, optionally filtered and sorted.</summary>
+            <param name="isCompleted">Optional completed-status filter.</param>
+            <param name="sortByDueDate">Sort tasks by due date when true.</param>
+        </member>
+        <member name="M:TaskManagement.Web.Controllers.TasksApiController.GetById(System.Int32)">
+            <summary>Gets a task by identifier.</summary>
+            <param name="id">Task identifier.</param>
+        </member>
+        <member name="M:TaskManagement.Web.Controllers.TasksApiController.Create(TaskManagement.Service.DTOs.CreateTaskDto)">
+            <summary>Creates a task.</summary>
+            <param name="dto">Task values.</param>
+        </member>
+        <member name="M:TaskManagement.Web.Controllers.TasksApiController.Update(System.Int32,TaskManagement.Service.DTOs.UpdateTaskDto)">
+            <summary>Updates an existing task.</summary>
+            <param name="id">Task identifier.</param>
+            <param name="dto">Updated task values.</param>
+        </member>
+        <member name="M:TaskManagement.Web.Controllers.TasksApiController.Delete(System.Int32)">
+            <summary>Deletes a task.</summary>
+            <param name="id">Task identifier.</param>
+        </member>
+        <member name="T:Program">
+            <summary>
+            Auto-generated public partial Program class for top-level statement apps.
+            </summary>
+        </member>
+    </members>
+</doc>

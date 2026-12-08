@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "wKeo+tikGnY=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\abdelrhman\\OneDrive - October 6 University Egypt\\Desktop\\API\\day 3\\TaskManagement.Service\\TaskManagement.Service.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\abdelrhman\\.nuget\\packages\\microsoft.extensions.dependencyinjection\\9.0.11\\microsoft.extensions.dependencyinjection.9.0.11.nupkg.sha512",
+    "C:\\Users\\abdelrhman\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\9.0.11\\microsoft.extensions.dependencyinjection.abstractions.9.0.11.nupkg.sha512"
+  ],
+  "logs": []
+}
